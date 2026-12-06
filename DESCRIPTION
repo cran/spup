@@ -1,8 +1,8 @@
 Package: spup
 Type: Package
 Title: Spatial Uncertainty Propagation Analysis
-Version: 1.4-0
-Date: 2024-01-09
+Version: 1.4-1
+Date: 2026-12-04
 Authors@R: c(person("Kasia", "Sawicka", email = "katwic55@ceh.ac.uk", role = c("aut", "cre")),
              person("Gerard", "Heuvelink", email = "gerard.heuvelink@wur.nl", role = c("aut")),
              person("Dennis", "Walvoort", email = "dennis.walvoort@wur.nl", role = c("aut")),
@@ -27,7 +27,7 @@ LazyData: true
 VignetteBuilder: knitr
 RoxygenNote: 7.2.3
 NeedsCompilation: no
-Packaged: 2024-01-10 13:55:09 UTC; ks
+Packaged: 2026-12-06 03:06:33 UTC; ks
 Author: Kasia Sawicka [aut, cre],
   Gerard Heuvelink [aut],
   Dennis Walvoort [aut],
@@ -35,4 +35,4 @@ Author: Kasia Sawicka [aut, cre],
   Damiano Luzzi [ctb]
 Maintainer: Kasia Sawicka <katwic55@ceh.ac.uk>
 Repository: CRAN
-Date/Publication: 2024-01-10 14:40:02 UTC
+Date/Publication: 2026-12-06 09:20:03 UTC

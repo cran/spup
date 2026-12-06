@@ -1,4 +1,4 @@
-df4dc055a55622df95dac56eaaa7e9f7 *DESCRIPTION
+11c06d5f684fa951192485d9bf58e0fb *DESCRIPTION
 750fb7fbb893bbae492b0fd5890d158d *NAMESPACE
 ba1016a054dc093152ed1cbe3eca4ea5 *R/OC-data.R
 d69da9f62e786662572ee566efbcf6dc *R/OC_sd-data.R
@@ -51,16 +51,16 @@ f6ff0d3d2641a74ea0e952cf0cc118b0 *R/varcov.R
 4f3175379b8868f73d69adddcbb69353 *inst/NEWS.Rd
 61a2ddb0dadeed7f3c57991e2a117a92 *inst/doc/CN_v2.R
 fb6982693af2761b9726cb8056c7ab85 *inst/doc/CN_v2.Rmd
-a504609280e61924d711bda5b4def5f3 *inst/doc/CN_v2.html
+59432bbf682a8a00755caafca4c14081 *inst/doc/CN_v2.html
 6ce8624d430e59aa8b694452f6928838 *inst/doc/DEM_v3.R
 af92bebded0e59782af5ba51085a845d *inst/doc/DEM_v3.Rmd
-18a6310835d1ae3a2594d6b208432fe0 *inst/doc/DEM_v3.html
+2aae3cffcfa591771540f0f8a2d6011d *inst/doc/DEM_v3.html
 523bbf6827e4b02156cdd653c3136c46 *inst/doc/ExternalModel_v2.R
 08f5139af4d2bfe8b47aea1da490bb6c *inst/doc/ExternalModel_v2.Rmd
-d4c17e85964b2352daadadad11a05a87 *inst/doc/ExternalModel_v2.html
+804ce31172853c569eef5391f54ce237 *inst/doc/ExternalModel_v2.html
 8deebe18fd4beabe53b0697865e4907e *inst/doc/Rotterdam.R
 463f6126b692606eabf63417401bd7df *inst/doc/Rotterdam.Rmd
-04138b43c6b424fa52ad73ff7ebbefca *inst/doc/Rotterdam.html
+8956202af8cd935000c7568fe5bdf91e *inst/doc/Rotterdam.html
 71fb8432b4d1a12aaabf079dc120d92a *man/OC.Rd
 ecac43aaf5657c339ec1850290bcd66b *man/OC_sd.Rd
 b02211b11df28803adf722cad3817735 *man/TN.Rd
@@ -109,7 +109,7 @@ c9c35b3c1109cecc8f7756d3d672bde5 *tests/test_genSample_jointSPDF.R
 70a70a9cdd462c8ac9b64f5308f1c309 *tests/test_makeCRM.R
 1e4c945903cc1a7921237eac82fe2de6 *tests/test_propagate_raster.R
 4aebf9e9f3a27ddae9cf54ec8635849f *tests/test_render.R
-722e0cedf1426d7ce9d5e3347728edaf *tests/testthat/test_spup.R
+945a60621e4c41e8f62afa063ad322f2 *tests/testthat/test_spup.R
 fb6982693af2761b9726cb8056c7ab85 *vignettes/CN_v2.Rmd
 809c63d021ca5a986ddfb714d5ad15c5 *vignettes/CN_v2.md
 af92bebded0e59782af5ba51085a845d *vignettes/DEM_v3.Rmd
